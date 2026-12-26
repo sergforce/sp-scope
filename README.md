@@ -4,6 +4,22 @@
 
 SP Scope is a browser-based viewer for RF scattering parameters (S-parameters). Overlay measurements from different components, inspect complex traces on a Smith chart, and compare values at selected frequencies. Files are processed locally in your browser and stay on your device.
 
+## Screenshots
+
+These examples use two simulated two-port Touchstone files for band-pass filters centered at 2.42 GHz and 2.48 GHz.
+
+### Compare transmission with frequency markers
+
+At 2.4 GHz, the 2.42 GHz filter has lower insertion loss. At 2.5 GHz, the 2.48 GHz filter has lower loss. The marker table shows S21 for both filters at each selected frequency.
+
+![SP Scope showing two S21 magnitude sweeps in dB with three frequency markers and their readings](docs/images/cartesian.png)
+
+### Inspect input matching on a Smith chart
+
+The S11 traces show how each filter's input match changes over the same 2–3 GHz sweep. Points closer to the center indicate a better match to 50 Ω.
+
+![Smith chart with green and pink S11 traces for the two simulated filters](docs/images/smith.png)
+
 ## Quick start
 
 1. Open [SP Scope](https://sergforce.github.io/sp-scope/) and drag two `.s2p` files onto the plot, or use **Add files**. Choose **Try sample** to explore the Cartesian controls without your own data.
